@@ -4,6 +4,16 @@
 see also:
 [DuckDB JDBC API](https://duckdb.org/docs/api/java.html)
 
+# running the tests
+
+Requirements:
+- JDK 21 (see `.sdkmanrc`; run `sdk env` if you use [SDKMAN](https://sdkman.io/))
+- Docker (`DuckdbS3Test` starts a [LocalStack](https://www.localstack.cloud/) container via [Testcontainers](https://java.testcontainers.org/))
+
+```
+mvn test
+```
+
 # duckdb extensions
 - [aws](https://duckdb.org/docs/extensions/aws)
 - [httpfs](https://duckdb.org/docs/extensions/httpfs/overview.html)
